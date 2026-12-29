@@ -111,7 +111,7 @@ module apb3_slave_top #(
 
     /* verilator lint_off PINCONNECTEMPTY */
     // Output FIFO: PCLK -> 133 MHz
-    adn_common_cdc_fifo #(
+    cdc_fifo #(
         .DATA_WIDTH(DW), .FIFO_SIZE(FIFO_ADDR_WIDTH), .SYNC_STAGES(2)
     ) u_output_fifo (
         .data_in_i        (out_fifo_wdata),
@@ -129,7 +129,7 @@ module apb3_slave_top #(
     );
 
     // Input FIFO: 133 MHz -> PCLK
-    adn_common_cdc_fifo #(
+    cdc_fifo #(
         .DATA_WIDTH(DW), .FIFO_SIZE(FIFO_ADDR_WIDTH), .SYNC_STAGES(2)
     ) u_input_fifo (
         .data_in_i        (in_fifo_wdata),
