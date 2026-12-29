@@ -1,4 +1,4 @@
-module adn_common_cdc_fifo #(
+module cdc_fifo #(
     parameter int DATA_WIDTH  = 8,  // Width of the data bus
     parameter int FIFO_SIZE   = 2,  // Log2 of the FIFO depth
     parameter int SYNC_STAGES = 2   // Number of synchronization stages
